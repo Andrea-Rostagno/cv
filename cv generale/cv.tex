@@ -1,0 +1,83 @@
+\documentclass[10pt,a4paper]{article}
+
+% ------------------
+% PACKAGES
+% ------------------
+\usepackage[margin=1.35cm]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+\usepackage{setspace}
+\usepackage{xcolor}
+
+% ------------------
+% STYLE
+% ------------------
+\definecolor{sectionblue}{HTML}{123B6D}
+\setlength{\parindent}{0pt}
+\pagenumbering{gobble}
+\setstretch{1.02}
+\setlist[itemize]{leftmargin=*, nosep, topsep=0.12em, itemsep=0.08em}
+\titleformat{\section}{\normalsize\bfseries\color{sectionblue}\uppercase}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{0.62em}{0.32em}
+
+\newcommand{\cvitem}[2]{\textbf{#1} \hfill \textit{#2}\\}
+\newcommand{\tightvspace}{\vspace{0.18em}}
+
+% ------------------
+% DOCUMENT
+% ------------------
+\begin{document}
+
+{\Large \textbf{Andrea Rostagno}}\\[-0.05em]
+\textbf{MSc Mathematical Engineering Student | Quantitative Finance, Data Analytics \& AI Automation}\\
+Turin, Italy \quad | \quad \href{mailto:andrearosti2002@email.com}{andrearosti2002@email.com} \quad | \quad
+\href{https://www.linkedin.com/in/andrea-rostagno/}{linkedin.com/in/andrea-rostagno} \quad | \quad
+\href{https://github.com/Andrea-Rostagno}{github.com/Andrea-Rostagno}
+
+\section*{Profile}
+Mathematical Engineering student with a strong focus on quantitative finance, financial analytics, risk modelling and AI-enabled automation. I combine rigorous mathematical training with hands-on implementation in Python, MATLAB, R and modern web/data tools. Interested in applying modelling, coding and analytical problem solving to banking, markets, risk, corporate finance and innovation projects.
+
+\section*{Education}
+\cvitem{MSc in Mathematical Engineering, Politecnico di Torino}{2025 -- Present}
+Focus on numerical optimisation, stochastic models, quantitative finance, data science and decision-making under uncertainty.
+
+\tightvspace
+\cvitem{BSc in Mathematical Engineering, Politecnico di Torino}{2021 -- 2025}
+Core training in applied mathematics, probability, statistics, numerical methods and scientific computing.\\
+\textit{Bachelor Thesis -- Industry collaboration with Oops Tech Srl:} \textit{Estimation of Copulas in Finance: Analysis on the DAX}. Dependence modelling, volatility analysis and quantitative risk estimation on real financial market data.
+
+\section*{Selected Experience \& Projects}
+\cvitem{Financial Analytics \& Equity Valuation Platform -- USA/EU Companies}{Personal project, 2026}
+\begin{itemize}
+  \item Built a professional Python/Streamlit dashboard for fundamental analysis of listed companies, with modules for financial statements, ratios, DCF, WACC, peer multiples, scenario analysis, sensitivity, risk, quality and scorecard.
+  \item Developed data ingestion and analysis logic for US and European equities, including financial parsing, exportable company notebooks and structured valuation workflows.
+\end{itemize}
+
+\cvitem{Quantitative Trading, Risk Modelling \& Backtesting}{Personal projects, 2024 -- Present}
+\begin{itemize}
+  \item Designed systematic trading and risk filters for DAX, XAUUSD, BTC and futures using Python and MQL5, with custom backtests, SL/TP logic and performance reporting.
+  \item Tested mean-reversion and trend-following ideas on DAX, including SuperTrend, EMA/Kalman filters, trailing-stop logic and parameter optimisation.
+  \item Built event-driven market analysis prototypes combining social/news signals, NLP/ML feature pipelines, backtesting and MetaTrader 5 execution architecture.
+\end{itemize}
+
+\cvitem{Research Member \& Published Author -- Starting Finance Club PoliTo}{2024 -- Present}
+\begin{itemize}
+  \item Contribute to market analysis and quantitative research activities, translating financial data into structured insights and presentation-ready outputs.
+  \item Co-authored \textit{Monte Carlo Methods and Portfolio Simulation}, a research paper on Monte Carlo methods, copulas and GARCH models for portfolio simulation, VaR/CVaR estimation and financial risk analysis. Paper available \href{https://sfclubpolito.it/pdf-viewer.html?file=Pubblicazioni%2FMonte%20Carlo%20Methods%20and%20Portfolio%20Simulation.pdf&lang=it}{here}.
+\end{itemize}
+
+\cvitem{AI, Web \& Automation Products}{Personal projects, 2025 -- Present}
+\begin{itemize}
+  \item Developed Rostagno Lab, a Next.js/TypeScript knowledge platform with Supabase authentication, protected routes, MDX content, premium access logic and server-side workflows.
+  \item Built data-automation pipelines for lead generation and scraping across Italian and Spanish dental markets, plus marketing/email templates and operational datasets.
+\end{itemize}
+
+\section*{Technical Skills}
+\textbf{Programming \& Data:} Python, MATLAB, R, SQL, TypeScript, Git, Jupyter, Streamlit, Next.js, Supabase, LaTeX, Excel.\\
+\textbf{Finance \& Quant:} financial statement analysis, DCF, WACC, valuation multiples, risk modelling, time series, backtesting, stochastic/numerical optimisation, copulas, Monte Carlo, Gurobi.\\
+\textbf{Machine Learning \& Analytics:} supervised learning, feature engineering, PCA, classification, NLP pipelines, model evaluation, dashboards and reporting.\\
+\textbf{AI \& Automation:} advanced use of LLM agents, plugins, custom skills, tool orchestration and AI-assisted coding; able to integrate AI systems into workflows, products and data pipelines to solve complex practical problems end to end.\\
+\textbf{Languages:} Italian native, English professional working proficiency.
+
+\end{document}
